@@ -1,0 +1,4342 @@
+[
+  {
+    "cpk": "base",
+    "target": "font/Catherine.ttf",
+    "chosen_src": "font/Catherine.ttf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "font/E_Catherine.ttf",
+        "rule": "strip_e_"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_S/message/mfmsg.bmd",
+    "chosen_src": "kfmiddlefloor_S/message/mfmsg.bmd",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/message/mfmsg.bmd",
+        "rule": "kfmiddlefloor_E_to_S"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_F/message/mfmsg.bmd",
+    "chosen_src": "kfmiddlefloor_F/message/mfmsg.bmd",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/message/mfmsg.bmd",
+        "rule": "kfmiddlefloor_E_to_F"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_G/message/mfmsg.bmd",
+    "chosen_src": "kfmiddlefloor_G/message/mfmsg.bmd",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/message/mfmsg.bmd",
+        "rule": "kfmiddlefloor_E_to_G"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_I/message/mfmsg.bmd",
+    "chosen_src": "kfmiddlefloor_I/message/mfmsg.bmd",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/message/mfmsg.bmd",
+        "rule": "kfmiddlefloor_E_to_I"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_S/script/mf_02_01.bf",
+    "chosen_src": "kfmiddlefloor_S/script/mf_02_01.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_02_01.bf",
+        "rule": "kfmiddlefloor_E_to_S"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_F/script/mf_02_01.bf",
+    "chosen_src": "kfmiddlefloor_F/script/mf_02_01.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_02_01.bf",
+        "rule": "kfmiddlefloor_E_to_F"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_G/script/mf_02_01.bf",
+    "chosen_src": "kfmiddlefloor_G/script/mf_02_01.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_02_01.bf",
+        "rule": "kfmiddlefloor_E_to_G"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_I/script/mf_02_01.bf",
+    "chosen_src": "kfmiddlefloor_I/script/mf_02_01.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_02_01.bf",
+        "rule": "kfmiddlefloor_E_to_I"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_S/script/mf_02_02.bf",
+    "chosen_src": "kfmiddlefloor_S/script/mf_02_02.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_02_02.bf",
+        "rule": "kfmiddlefloor_E_to_S"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_F/script/mf_02_02.bf",
+    "chosen_src": "kfmiddlefloor_F/script/mf_02_02.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_02_02.bf",
+        "rule": "kfmiddlefloor_E_to_F"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_G/script/mf_02_02.bf",
+    "chosen_src": "kfmiddlefloor_G/script/mf_02_02.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_02_02.bf",
+        "rule": "kfmiddlefloor_E_to_G"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_I/script/mf_02_02.bf",
+    "chosen_src": "kfmiddlefloor_I/script/mf_02_02.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_02_02.bf",
+        "rule": "kfmiddlefloor_E_to_I"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_S/script/mf_03_01.bf",
+    "chosen_src": "kfmiddlefloor_S/script/mf_03_01.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_03_01.bf",
+        "rule": "kfmiddlefloor_E_to_S"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_F/script/mf_03_01.bf",
+    "chosen_src": "kfmiddlefloor_F/script/mf_03_01.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_03_01.bf",
+        "rule": "kfmiddlefloor_E_to_F"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_G/script/mf_03_01.bf",
+    "chosen_src": "kfmiddlefloor_G/script/mf_03_01.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_03_01.bf",
+        "rule": "kfmiddlefloor_E_to_G"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_I/script/mf_03_01.bf",
+    "chosen_src": "kfmiddlefloor_I/script/mf_03_01.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_03_01.bf",
+        "rule": "kfmiddlefloor_E_to_I"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_S/script/mf_03_02.bf",
+    "chosen_src": "kfmiddlefloor_S/script/mf_03_02.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_03_02.bf",
+        "rule": "kfmiddlefloor_E_to_S"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_F/script/mf_03_02.bf",
+    "chosen_src": "kfmiddlefloor_F/script/mf_03_02.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_03_02.bf",
+        "rule": "kfmiddlefloor_E_to_F"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_G/script/mf_03_02.bf",
+    "chosen_src": "kfmiddlefloor_G/script/mf_03_02.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_03_02.bf",
+        "rule": "kfmiddlefloor_E_to_G"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_I/script/mf_03_02.bf",
+    "chosen_src": "kfmiddlefloor_I/script/mf_03_02.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_03_02.bf",
+        "rule": "kfmiddlefloor_E_to_I"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_S/script/mf_04_01.bf",
+    "chosen_src": "kfmiddlefloor_S/script/mf_04_01.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_04_01.bf",
+        "rule": "kfmiddlefloor_E_to_S"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_F/script/mf_04_01.bf",
+    "chosen_src": "kfmiddlefloor_F/script/mf_04_01.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_04_01.bf",
+        "rule": "kfmiddlefloor_E_to_F"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_G/script/mf_04_01.bf",
+    "chosen_src": "kfmiddlefloor_G/script/mf_04_01.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_04_01.bf",
+        "rule": "kfmiddlefloor_E_to_G"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_I/script/mf_04_01.bf",
+    "chosen_src": "kfmiddlefloor_I/script/mf_04_01.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_04_01.bf",
+        "rule": "kfmiddlefloor_E_to_I"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_S/script/mf_05_01.bf",
+    "chosen_src": "kfmiddlefloor_S/script/mf_05_01.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_05_01.bf",
+        "rule": "kfmiddlefloor_E_to_S"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_F/script/mf_05_01.bf",
+    "chosen_src": "kfmiddlefloor_F/script/mf_05_01.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_05_01.bf",
+        "rule": "kfmiddlefloor_E_to_F"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_G/script/mf_05_01.bf",
+    "chosen_src": "kfmiddlefloor_G/script/mf_05_01.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_05_01.bf",
+        "rule": "kfmiddlefloor_E_to_G"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_I/script/mf_05_01.bf",
+    "chosen_src": "kfmiddlefloor_I/script/mf_05_01.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_05_01.bf",
+        "rule": "kfmiddlefloor_E_to_I"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_S/script/mf_05_02.bf",
+    "chosen_src": "kfmiddlefloor_S/script/mf_05_02.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_05_02.bf",
+        "rule": "kfmiddlefloor_E_to_S"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_F/script/mf_05_02.bf",
+    "chosen_src": "kfmiddlefloor_F/script/mf_05_02.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_05_02.bf",
+        "rule": "kfmiddlefloor_E_to_F"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_G/script/mf_05_02.bf",
+    "chosen_src": "kfmiddlefloor_G/script/mf_05_02.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_05_02.bf",
+        "rule": "kfmiddlefloor_E_to_G"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_I/script/mf_05_02.bf",
+    "chosen_src": "kfmiddlefloor_I/script/mf_05_02.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_05_02.bf",
+        "rule": "kfmiddlefloor_E_to_I"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_S/script/mf_06_01.bf",
+    "chosen_src": "kfmiddlefloor_S/script/mf_06_01.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_06_01.bf",
+        "rule": "kfmiddlefloor_E_to_S"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_F/script/mf_06_01.bf",
+    "chosen_src": "kfmiddlefloor_F/script/mf_06_01.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_06_01.bf",
+        "rule": "kfmiddlefloor_E_to_F"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_G/script/mf_06_01.bf",
+    "chosen_src": "kfmiddlefloor_G/script/mf_06_01.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_06_01.bf",
+        "rule": "kfmiddlefloor_E_to_G"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_I/script/mf_06_01.bf",
+    "chosen_src": "kfmiddlefloor_I/script/mf_06_01.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_06_01.bf",
+        "rule": "kfmiddlefloor_E_to_I"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_S/script/mf_06_02.bf",
+    "chosen_src": "kfmiddlefloor_S/script/mf_06_02.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_06_02.bf",
+        "rule": "kfmiddlefloor_E_to_S"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_F/script/mf_06_02.bf",
+    "chosen_src": "kfmiddlefloor_F/script/mf_06_02.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_06_02.bf",
+        "rule": "kfmiddlefloor_E_to_F"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_G/script/mf_06_02.bf",
+    "chosen_src": "kfmiddlefloor_G/script/mf_06_02.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_06_02.bf",
+        "rule": "kfmiddlefloor_E_to_G"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_I/script/mf_06_02.bf",
+    "chosen_src": "kfmiddlefloor_I/script/mf_06_02.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_06_02.bf",
+        "rule": "kfmiddlefloor_E_to_I"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_S/script/mf_06_03.bf",
+    "chosen_src": "kfmiddlefloor_S/script/mf_06_03.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_06_03.bf",
+        "rule": "kfmiddlefloor_E_to_S"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_F/script/mf_06_03.bf",
+    "chosen_src": "kfmiddlefloor_F/script/mf_06_03.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_06_03.bf",
+        "rule": "kfmiddlefloor_E_to_F"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_G/script/mf_06_03.bf",
+    "chosen_src": "kfmiddlefloor_G/script/mf_06_03.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_06_03.bf",
+        "rule": "kfmiddlefloor_E_to_G"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_I/script/mf_06_03.bf",
+    "chosen_src": "kfmiddlefloor_I/script/mf_06_03.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_06_03.bf",
+        "rule": "kfmiddlefloor_E_to_I"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_S/script/mf_07_01_kc.bf",
+    "chosen_src": "kfmiddlefloor_S/script/mf_07_01_kc.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_07_01_kc.bf",
+        "rule": "kfmiddlefloor_E_to_S"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_F/script/mf_07_01_kc.bf",
+    "chosen_src": "kfmiddlefloor_F/script/mf_07_01_kc.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_07_01_kc.bf",
+        "rule": "kfmiddlefloor_E_to_F"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_G/script/mf_07_01_kc.bf",
+    "chosen_src": "kfmiddlefloor_G/script/mf_07_01_kc.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_07_01_kc.bf",
+        "rule": "kfmiddlefloor_E_to_G"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_I/script/mf_07_01_kc.bf",
+    "chosen_src": "kfmiddlefloor_I/script/mf_07_01_kc.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_07_01_kc.bf",
+        "rule": "kfmiddlefloor_E_to_I"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_S/script/mf_07_01_r.bf",
+    "chosen_src": "kfmiddlefloor_S/script/mf_07_01_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_07_01_r.bf",
+        "rule": "kfmiddlefloor_E_to_S"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_F/script/mf_07_01_r.bf",
+    "chosen_src": "kfmiddlefloor_F/script/mf_07_01_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_07_01_r.bf",
+        "rule": "kfmiddlefloor_E_to_F"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_G/script/mf_07_01_r.bf",
+    "chosen_src": "kfmiddlefloor_G/script/mf_07_01_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_07_01_r.bf",
+        "rule": "kfmiddlefloor_E_to_G"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_I/script/mf_07_01_r.bf",
+    "chosen_src": "kfmiddlefloor_I/script/mf_07_01_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_07_01_r.bf",
+        "rule": "kfmiddlefloor_E_to_I"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_S/script/mf_07_02_kc.bf",
+    "chosen_src": "kfmiddlefloor_S/script/mf_07_02_kc.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_07_02_kc.bf",
+        "rule": "kfmiddlefloor_E_to_S"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_F/script/mf_07_02_kc.bf",
+    "chosen_src": "kfmiddlefloor_F/script/mf_07_02_kc.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_07_02_kc.bf",
+        "rule": "kfmiddlefloor_E_to_F"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_G/script/mf_07_02_kc.bf",
+    "chosen_src": "kfmiddlefloor_G/script/mf_07_02_kc.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_07_02_kc.bf",
+        "rule": "kfmiddlefloor_E_to_G"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_I/script/mf_07_02_kc.bf",
+    "chosen_src": "kfmiddlefloor_I/script/mf_07_02_kc.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_07_02_kc.bf",
+        "rule": "kfmiddlefloor_E_to_I"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_S/script/mf_07_02_r.bf",
+    "chosen_src": "kfmiddlefloor_S/script/mf_07_02_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_07_02_r.bf",
+        "rule": "kfmiddlefloor_E_to_S"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_F/script/mf_07_02_r.bf",
+    "chosen_src": "kfmiddlefloor_F/script/mf_07_02_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_07_02_r.bf",
+        "rule": "kfmiddlefloor_E_to_F"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_G/script/mf_07_02_r.bf",
+    "chosen_src": "kfmiddlefloor_G/script/mf_07_02_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_07_02_r.bf",
+        "rule": "kfmiddlefloor_E_to_G"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_I/script/mf_07_02_r.bf",
+    "chosen_src": "kfmiddlefloor_I/script/mf_07_02_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_07_02_r.bf",
+        "rule": "kfmiddlefloor_E_to_I"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_S/script/mf_07_03_kc.bf",
+    "chosen_src": "kfmiddlefloor_S/script/mf_07_03_kc.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_07_03_kc.bf",
+        "rule": "kfmiddlefloor_E_to_S"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_F/script/mf_07_03_kc.bf",
+    "chosen_src": "kfmiddlefloor_F/script/mf_07_03_kc.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_07_03_kc.bf",
+        "rule": "kfmiddlefloor_E_to_F"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_G/script/mf_07_03_kc.bf",
+    "chosen_src": "kfmiddlefloor_G/script/mf_07_03_kc.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_07_03_kc.bf",
+        "rule": "kfmiddlefloor_E_to_G"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_I/script/mf_07_03_kc.bf",
+    "chosen_src": "kfmiddlefloor_I/script/mf_07_03_kc.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_07_03_kc.bf",
+        "rule": "kfmiddlefloor_E_to_I"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_S/script/mf_07_03_r.bf",
+    "chosen_src": "kfmiddlefloor_S/script/mf_07_03_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_07_03_r.bf",
+        "rule": "kfmiddlefloor_E_to_S"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_F/script/mf_07_03_r.bf",
+    "chosen_src": "kfmiddlefloor_F/script/mf_07_03_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_07_03_r.bf",
+        "rule": "kfmiddlefloor_E_to_F"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_G/script/mf_07_03_r.bf",
+    "chosen_src": "kfmiddlefloor_G/script/mf_07_03_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_07_03_r.bf",
+        "rule": "kfmiddlefloor_E_to_G"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_I/script/mf_07_03_r.bf",
+    "chosen_src": "kfmiddlefloor_I/script/mf_07_03_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_07_03_r.bf",
+        "rule": "kfmiddlefloor_E_to_I"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_S/script/mf_07_04_kc.bf",
+    "chosen_src": "kfmiddlefloor_S/script/mf_07_04_kc.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_07_04_kc.bf",
+        "rule": "kfmiddlefloor_E_to_S"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_F/script/mf_07_04_kc.bf",
+    "chosen_src": "kfmiddlefloor_F/script/mf_07_04_kc.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_07_04_kc.bf",
+        "rule": "kfmiddlefloor_E_to_F"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_G/script/mf_07_04_kc.bf",
+    "chosen_src": "kfmiddlefloor_G/script/mf_07_04_kc.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_07_04_kc.bf",
+        "rule": "kfmiddlefloor_E_to_G"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_I/script/mf_07_04_kc.bf",
+    "chosen_src": "kfmiddlefloor_I/script/mf_07_04_kc.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_07_04_kc.bf",
+        "rule": "kfmiddlefloor_E_to_I"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_S/script/mf_07_04_r.bf",
+    "chosen_src": "kfmiddlefloor_S/script/mf_07_04_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_07_04_r.bf",
+        "rule": "kfmiddlefloor_E_to_S"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_F/script/mf_07_04_r.bf",
+    "chosen_src": "kfmiddlefloor_F/script/mf_07_04_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_07_04_r.bf",
+        "rule": "kfmiddlefloor_E_to_F"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_G/script/mf_07_04_r.bf",
+    "chosen_src": "kfmiddlefloor_G/script/mf_07_04_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_07_04_r.bf",
+        "rule": "kfmiddlefloor_E_to_G"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_I/script/mf_07_04_r.bf",
+    "chosen_src": "kfmiddlefloor_I/script/mf_07_04_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_07_04_r.bf",
+        "rule": "kfmiddlefloor_E_to_I"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_S/script/mf_09_01_kc.bf",
+    "chosen_src": "kfmiddlefloor_S/script/mf_09_01_kc.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_09_01_kc.bf",
+        "rule": "kfmiddlefloor_E_to_S"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_F/script/mf_09_01_kc.bf",
+    "chosen_src": "kfmiddlefloor_F/script/mf_09_01_kc.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_09_01_kc.bf",
+        "rule": "kfmiddlefloor_E_to_F"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_G/script/mf_09_01_kc.bf",
+    "chosen_src": "kfmiddlefloor_G/script/mf_09_01_kc.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_09_01_kc.bf",
+        "rule": "kfmiddlefloor_E_to_G"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_I/script/mf_09_01_kc.bf",
+    "chosen_src": "kfmiddlefloor_I/script/mf_09_01_kc.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_09_01_kc.bf",
+        "rule": "kfmiddlefloor_E_to_I"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_S/script/mf_09_01_r.bf",
+    "chosen_src": "kfmiddlefloor_S/script/mf_09_01_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_09_01_r.bf",
+        "rule": "kfmiddlefloor_E_to_S"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_F/script/mf_09_01_r.bf",
+    "chosen_src": "kfmiddlefloor_F/script/mf_09_01_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_09_01_r.bf",
+        "rule": "kfmiddlefloor_E_to_F"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_G/script/mf_09_01_r.bf",
+    "chosen_src": "kfmiddlefloor_G/script/mf_09_01_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_09_01_r.bf",
+        "rule": "kfmiddlefloor_E_to_G"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_I/script/mf_09_01_r.bf",
+    "chosen_src": "kfmiddlefloor_I/script/mf_09_01_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_09_01_r.bf",
+        "rule": "kfmiddlefloor_E_to_I"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_S/script/mf_09_02_kc.bf",
+    "chosen_src": "kfmiddlefloor_S/script/mf_09_02_kc.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_09_02_kc.bf",
+        "rule": "kfmiddlefloor_E_to_S"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_F/script/mf_09_02_kc.bf",
+    "chosen_src": "kfmiddlefloor_F/script/mf_09_02_kc.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_09_02_kc.bf",
+        "rule": "kfmiddlefloor_E_to_F"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_G/script/mf_09_02_kc.bf",
+    "chosen_src": "kfmiddlefloor_G/script/mf_09_02_kc.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_09_02_kc.bf",
+        "rule": "kfmiddlefloor_E_to_G"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_I/script/mf_09_02_kc.bf",
+    "chosen_src": "kfmiddlefloor_I/script/mf_09_02_kc.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_09_02_kc.bf",
+        "rule": "kfmiddlefloor_E_to_I"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_S/script/mf_09_02_r.bf",
+    "chosen_src": "kfmiddlefloor_S/script/mf_09_02_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_09_02_r.bf",
+        "rule": "kfmiddlefloor_E_to_S"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_F/script/mf_09_02_r.bf",
+    "chosen_src": "kfmiddlefloor_F/script/mf_09_02_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_09_02_r.bf",
+        "rule": "kfmiddlefloor_E_to_F"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_G/script/mf_09_02_r.bf",
+    "chosen_src": "kfmiddlefloor_G/script/mf_09_02_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_09_02_r.bf",
+        "rule": "kfmiddlefloor_E_to_G"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_I/script/mf_09_02_r.bf",
+    "chosen_src": "kfmiddlefloor_I/script/mf_09_02_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_09_02_r.bf",
+        "rule": "kfmiddlefloor_E_to_I"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_S/script/mf_09_03_kc.bf",
+    "chosen_src": "kfmiddlefloor_S/script/mf_09_03_kc.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_09_03_kc.bf",
+        "rule": "kfmiddlefloor_E_to_S"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_F/script/mf_09_03_kc.bf",
+    "chosen_src": "kfmiddlefloor_F/script/mf_09_03_kc.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_09_03_kc.bf",
+        "rule": "kfmiddlefloor_E_to_F"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_G/script/mf_09_03_kc.bf",
+    "chosen_src": "kfmiddlefloor_G/script/mf_09_03_kc.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_09_03_kc.bf",
+        "rule": "kfmiddlefloor_E_to_G"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_I/script/mf_09_03_kc.bf",
+    "chosen_src": "kfmiddlefloor_I/script/mf_09_03_kc.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_09_03_kc.bf",
+        "rule": "kfmiddlefloor_E_to_I"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_S/script/mf_09_03_r.bf",
+    "chosen_src": "kfmiddlefloor_S/script/mf_09_03_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_09_03_r.bf",
+        "rule": "kfmiddlefloor_E_to_S"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_F/script/mf_09_03_r.bf",
+    "chosen_src": "kfmiddlefloor_F/script/mf_09_03_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_09_03_r.bf",
+        "rule": "kfmiddlefloor_E_to_F"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_G/script/mf_09_03_r.bf",
+    "chosen_src": "kfmiddlefloor_G/script/mf_09_03_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_09_03_r.bf",
+        "rule": "kfmiddlefloor_E_to_G"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_I/script/mf_09_03_r.bf",
+    "chosen_src": "kfmiddlefloor_I/script/mf_09_03_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_09_03_r.bf",
+        "rule": "kfmiddlefloor_E_to_I"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_S/script/mf_09_04_kc.bf",
+    "chosen_src": "kfmiddlefloor_S/script/mf_09_04_kc.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_09_04_kc.bf",
+        "rule": "kfmiddlefloor_E_to_S"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_F/script/mf_09_04_kc.bf",
+    "chosen_src": "kfmiddlefloor_F/script/mf_09_04_kc.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_09_04_kc.bf",
+        "rule": "kfmiddlefloor_E_to_F"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_G/script/mf_09_04_kc.bf",
+    "chosen_src": "kfmiddlefloor_G/script/mf_09_04_kc.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_09_04_kc.bf",
+        "rule": "kfmiddlefloor_E_to_G"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_I/script/mf_09_04_kc.bf",
+    "chosen_src": "kfmiddlefloor_I/script/mf_09_04_kc.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_09_04_kc.bf",
+        "rule": "kfmiddlefloor_E_to_I"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_S/script/mf_09_04_r.bf",
+    "chosen_src": "kfmiddlefloor_S/script/mf_09_04_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_09_04_r.bf",
+        "rule": "kfmiddlefloor_E_to_S"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_F/script/mf_09_04_r.bf",
+    "chosen_src": "kfmiddlefloor_F/script/mf_09_04_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_09_04_r.bf",
+        "rule": "kfmiddlefloor_E_to_F"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_G/script/mf_09_04_r.bf",
+    "chosen_src": "kfmiddlefloor_G/script/mf_09_04_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_09_04_r.bf",
+        "rule": "kfmiddlefloor_E_to_G"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_I/script/mf_09_04_r.bf",
+    "chosen_src": "kfmiddlefloor_I/script/mf_09_04_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_09_04_r.bf",
+        "rule": "kfmiddlefloor_E_to_I"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_S/script/mf_09_05_kc.bf",
+    "chosen_src": "kfmiddlefloor_S/script/mf_09_05_kc.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_09_05_kc.bf",
+        "rule": "kfmiddlefloor_E_to_S"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_F/script/mf_09_05_kc.bf",
+    "chosen_src": "kfmiddlefloor_F/script/mf_09_05_kc.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_09_05_kc.bf",
+        "rule": "kfmiddlefloor_E_to_F"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_G/script/mf_09_05_kc.bf",
+    "chosen_src": "kfmiddlefloor_G/script/mf_09_05_kc.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_09_05_kc.bf",
+        "rule": "kfmiddlefloor_E_to_G"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_I/script/mf_09_05_kc.bf",
+    "chosen_src": "kfmiddlefloor_I/script/mf_09_05_kc.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_09_05_kc.bf",
+        "rule": "kfmiddlefloor_E_to_I"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_S/script/mf_09_05_r.bf",
+    "chosen_src": "kfmiddlefloor_S/script/mf_09_05_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_09_05_r.bf",
+        "rule": "kfmiddlefloor_E_to_S"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_F/script/mf_09_05_r.bf",
+    "chosen_src": "kfmiddlefloor_F/script/mf_09_05_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_09_05_r.bf",
+        "rule": "kfmiddlefloor_E_to_F"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_G/script/mf_09_05_r.bf",
+    "chosen_src": "kfmiddlefloor_G/script/mf_09_05_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_09_05_r.bf",
+        "rule": "kfmiddlefloor_E_to_G"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_I/script/mf_09_05_r.bf",
+    "chosen_src": "kfmiddlefloor_I/script/mf_09_05_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_09_05_r.bf",
+        "rule": "kfmiddlefloor_E_to_I"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_S/script/mf_10_01_r.bf",
+    "chosen_src": "kfmiddlefloor_S/script/mf_10_01_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_10_01_r.bf",
+        "rule": "kfmiddlefloor_E_to_S"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_F/script/mf_10_01_r.bf",
+    "chosen_src": "kfmiddlefloor_F/script/mf_10_01_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_10_01_r.bf",
+        "rule": "kfmiddlefloor_E_to_F"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_G/script/mf_10_01_r.bf",
+    "chosen_src": "kfmiddlefloor_G/script/mf_10_01_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_10_01_r.bf",
+        "rule": "kfmiddlefloor_E_to_G"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_I/script/mf_10_01_r.bf",
+    "chosen_src": "kfmiddlefloor_I/script/mf_10_01_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_10_01_r.bf",
+        "rule": "kfmiddlefloor_E_to_I"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_S/script/mf_10_02_r.bf",
+    "chosen_src": "kfmiddlefloor_S/script/mf_10_02_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_10_02_r.bf",
+        "rule": "kfmiddlefloor_E_to_S"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_F/script/mf_10_02_r.bf",
+    "chosen_src": "kfmiddlefloor_F/script/mf_10_02_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_10_02_r.bf",
+        "rule": "kfmiddlefloor_E_to_F"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_G/script/mf_10_02_r.bf",
+    "chosen_src": "kfmiddlefloor_G/script/mf_10_02_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_10_02_r.bf",
+        "rule": "kfmiddlefloor_E_to_G"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_I/script/mf_10_02_r.bf",
+    "chosen_src": "kfmiddlefloor_I/script/mf_10_02_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_10_02_r.bf",
+        "rule": "kfmiddlefloor_E_to_I"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_S/script/mf_10_03_r.bf",
+    "chosen_src": "kfmiddlefloor_S/script/mf_10_03_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_10_03_r.bf",
+        "rule": "kfmiddlefloor_E_to_S"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_F/script/mf_10_03_r.bf",
+    "chosen_src": "kfmiddlefloor_F/script/mf_10_03_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_10_03_r.bf",
+        "rule": "kfmiddlefloor_E_to_F"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_G/script/mf_10_03_r.bf",
+    "chosen_src": "kfmiddlefloor_G/script/mf_10_03_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_10_03_r.bf",
+        "rule": "kfmiddlefloor_E_to_G"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_I/script/mf_10_03_r.bf",
+    "chosen_src": "kfmiddlefloor_I/script/mf_10_03_r.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_10_03_r.bf",
+        "rule": "kfmiddlefloor_E_to_I"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_S/script/mf_e02_01.bf",
+    "chosen_src": "kfmiddlefloor_S/script/mf_e02_01.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_e02_01.bf",
+        "rule": "kfmiddlefloor_E_to_S"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_F/script/mf_e02_01.bf",
+    "chosen_src": "kfmiddlefloor_F/script/mf_e02_01.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_e02_01.bf",
+        "rule": "kfmiddlefloor_E_to_F"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_G/script/mf_e02_01.bf",
+    "chosen_src": "kfmiddlefloor_G/script/mf_e02_01.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_e02_01.bf",
+        "rule": "kfmiddlefloor_E_to_G"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_I/script/mf_e02_01.bf",
+    "chosen_src": "kfmiddlefloor_I/script/mf_e02_01.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_e02_01.bf",
+        "rule": "kfmiddlefloor_E_to_I"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_S/script/mf_e02_02.bf",
+    "chosen_src": "kfmiddlefloor_S/script/mf_e02_02.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_e02_02.bf",
+        "rule": "kfmiddlefloor_E_to_S"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_F/script/mf_e02_02.bf",
+    "chosen_src": "kfmiddlefloor_F/script/mf_e02_02.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_e02_02.bf",
+        "rule": "kfmiddlefloor_E_to_F"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_G/script/mf_e02_02.bf",
+    "chosen_src": "kfmiddlefloor_G/script/mf_e02_02.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_e02_02.bf",
+        "rule": "kfmiddlefloor_E_to_G"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_I/script/mf_e02_02.bf",
+    "chosen_src": "kfmiddlefloor_I/script/mf_e02_02.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_e02_02.bf",
+        "rule": "kfmiddlefloor_E_to_I"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_S/script/mf_e03_01.bf",
+    "chosen_src": "kfmiddlefloor_S/script/mf_e03_01.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_e03_01.bf",
+        "rule": "kfmiddlefloor_E_to_S"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_F/script/mf_e03_01.bf",
+    "chosen_src": "kfmiddlefloor_F/script/mf_e03_01.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_e03_01.bf",
+        "rule": "kfmiddlefloor_E_to_F"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_G/script/mf_e03_01.bf",
+    "chosen_src": "kfmiddlefloor_G/script/mf_e03_01.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_e03_01.bf",
+        "rule": "kfmiddlefloor_E_to_G"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_I/script/mf_e03_01.bf",
+    "chosen_src": "kfmiddlefloor_I/script/mf_e03_01.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_e03_01.bf",
+        "rule": "kfmiddlefloor_E_to_I"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_S/script/mf_e05_02.bf",
+    "chosen_src": "kfmiddlefloor_S/script/mf_e05_02.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_e05_02.bf",
+        "rule": "kfmiddlefloor_E_to_S"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_F/script/mf_e05_02.bf",
+    "chosen_src": "kfmiddlefloor_F/script/mf_e05_02.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_e05_02.bf",
+        "rule": "kfmiddlefloor_E_to_F"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_G/script/mf_e05_02.bf",
+    "chosen_src": "kfmiddlefloor_G/script/mf_e05_02.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_e05_02.bf",
+        "rule": "kfmiddlefloor_E_to_G"
+      }
+    ]
+  },
+  {
+    "cpk": "keyfree",
+    "target": "kfmiddlefloor_I/script/mf_e05_02.bf",
+    "chosen_src": "kfmiddlefloor_I/script/mf_e05_02.bf",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "kfmiddlefloor_E/script/mf_e05_02.bf",
+        "rule": "kfmiddlefloor_E_to_I"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/panel/pzl_2d03sp2.spd",
+    "chosen_src": "puzzle/panel/E/pzl_2d03sp2.spd",
+    "chosen_rule": "basename_unique",
+    "discarded": [
+      {
+        "src": "puzzle/panel/F/pzl_2d03sp2.spd",
+        "rule": "basename_unique"
+      },
+      {
+        "src": "puzzle/panel/G/pzl_2d03sp2.spd",
+        "rule": "basename_unique"
+      },
+      {
+        "src": "puzzle/panel/I/pzl_2d03sp2.spd",
+        "rule": "basename_unique"
+      },
+      {
+        "src": "puzzle/panel/S/pzl_2d03sp2.spd",
+        "rule": "basename_unique"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/panel/rankpoints01.spd",
+    "chosen_src": "puzzle/panel/E/rankpoints01.spd",
+    "chosen_rule": "basename_unique",
+    "discarded": [
+      {
+        "src": "puzzle/panel/F/rankpoints01.spd",
+        "rule": "basename_unique"
+      },
+      {
+        "src": "puzzle/panel/G/rankpoints01.spd",
+        "rule": "basename_unique"
+      },
+      {
+        "src": "puzzle/panel/I/rankpoints01.spd",
+        "rule": "basename_unique"
+      },
+      {
+        "src": "puzzle/panel/S/rankpoints01.spd",
+        "rule": "basename_unique"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/common.bf",
+    "chosen_src": "puzzle/script_E/common.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/common.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/common.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/common.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/common.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/compe.bf",
+    "chosen_src": "puzzle/script_E/compe.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/compe.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/compe.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/compe.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/compe.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/p01_01.bf",
+    "chosen_src": "puzzle/script_E/p01_01.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/p01_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/p01_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/p01_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/p01_01.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/p01_02.bf",
+    "chosen_src": "puzzle/script_E/p01_02.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/p01_02.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/p01_02.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/p01_02.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/p01_02.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/p01_03.bf",
+    "chosen_src": "puzzle/script_E/p01_03.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/p01_03.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/p01_03.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/p01_03.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/p01_03.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/p02_01.bf",
+    "chosen_src": "puzzle/script_E/p02_01.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/p02_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/p02_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/p02_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/p02_01.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/p02_02.bf",
+    "chosen_src": "puzzle/script_E/p02_02.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/p02_02.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/p02_02.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/p02_02.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/p02_02.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/p02_03.bf",
+    "chosen_src": "puzzle/script_E/p02_03.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/p02_03.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/p02_03.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/p02_03.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/p02_03.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/p03_01.bf",
+    "chosen_src": "puzzle/script_E/p03_01.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/p03_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/p03_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/p03_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/p03_01.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/p03_02.bf",
+    "chosen_src": "puzzle/script_E/p03_02.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/p03_02.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/p03_02.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/p03_02.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/p03_02.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/p03_03.bf",
+    "chosen_src": "puzzle/script_E/p03_03.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/p03_03.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/p03_03.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/p03_03.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/p03_03.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/p04_01.bf",
+    "chosen_src": "puzzle/script_E/p04_01.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/p04_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/p04_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/p04_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/p04_01.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/p04_02.bf",
+    "chosen_src": "puzzle/script_E/p04_02.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/p04_02.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/p04_02.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/p04_02.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/p04_02.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/p05_01.bf",
+    "chosen_src": "puzzle/script_E/p05_01.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/p05_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/p05_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/p05_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/p05_01.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/p05_02.bf",
+    "chosen_src": "puzzle/script_E/p05_02.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/p05_02.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/p05_02.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/p05_02.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/p05_02.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/p05_03.bf",
+    "chosen_src": "puzzle/script_E/p05_03.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/p05_03.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/p05_03.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/p05_03.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/p05_03.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/p06_01.bf",
+    "chosen_src": "puzzle/script_E/p06_01.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/p06_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/p06_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/p06_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/p06_01.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/p06_02.bf",
+    "chosen_src": "puzzle/script_E/p06_02.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/p06_02.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/p06_02.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/p06_02.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/p06_02.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/p06_03.bf",
+    "chosen_src": "puzzle/script_E/p06_03.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/p06_03.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/p06_03.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/p06_03.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/p06_03.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/p06_04.bf",
+    "chosen_src": "puzzle/script_E/p06_04.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/p06_04.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/p06_04.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/p06_04.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/p06_04.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/p07_01.bf",
+    "chosen_src": "puzzle/script_E/p07_01.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/p07_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/p07_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/p07_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/p07_01.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/p07_02.bf",
+    "chosen_src": "puzzle/script_E/p07_02.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/p07_02.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/p07_02.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/p07_02.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/p07_02.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/p07_03.bf",
+    "chosen_src": "puzzle/script_E/p07_03.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/p07_03.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/p07_03.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/p07_03.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/p07_03.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/p07_04.bf",
+    "chosen_src": "puzzle/script_E/p07_04.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/p07_04.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/p07_04.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/p07_04.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/p07_04.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/p07_05.bf",
+    "chosen_src": "puzzle/script_E/p07_05.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/p07_05.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/p07_05.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/p07_05.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/p07_05.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/p08_01.bf",
+    "chosen_src": "puzzle/script_E/p08_01.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/p08_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/p08_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/p08_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/p08_01.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/p08_02.bf",
+    "chosen_src": "puzzle/script_E/p08_02.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/p08_02.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/p08_02.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/p08_02.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/p08_02.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/p09_01.bf",
+    "chosen_src": "puzzle/script_E/p09_01.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/p09_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/p09_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/p09_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/p09_01.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/p09_02.bf",
+    "chosen_src": "puzzle/script_E/p09_02.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/p09_02.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/p09_02.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/p09_02.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/p09_02.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/p09_03.bf",
+    "chosen_src": "puzzle/script_E/p09_03.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/p09_03.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/p09_03.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/p09_03.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/p09_03.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/p09_04.bf",
+    "chosen_src": "puzzle/script_E/p09_04.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/p09_04.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/p09_04.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/p09_04.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/p09_04.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/p09_05.bf",
+    "chosen_src": "puzzle/script_E/p09_05.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/p09_05.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/p09_05.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/p09_05.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/p09_05.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/p09_06.bf",
+    "chosen_src": "puzzle/script_E/p09_06.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/p09_06.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/p09_06.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/p09_06.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/p09_06.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/p10_01.bf",
+    "chosen_src": "puzzle/script_E/p10_01.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/p10_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/p10_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/p10_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/p10_01.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/p10_02.bf",
+    "chosen_src": "puzzle/script_E/p10_02.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/p10_02.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/p10_02.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/p10_02.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/p10_02.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/p10_03.bf",
+    "chosen_src": "puzzle/script_E/p10_03.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/p10_03.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/p10_03.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/p10_03.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/p10_03.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/p10_04.bf",
+    "chosen_src": "puzzle/script_E/p10_04.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/p10_04.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/p10_04.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/p10_04.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/p10_04.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/r01_01.bf",
+    "chosen_src": "puzzle/script_E/r01_01.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/r01_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/r01_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/r01_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/r01_01.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_01_00.bf",
+    "chosen_src": "puzzle/script_E/t01_01_00.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_01_00.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_01_00.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_01_00.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_01_00.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_01_01.bf",
+    "chosen_src": "puzzle/script_E/t01_01_01.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_01_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_01_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_01_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_01_01.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_01_02.bf",
+    "chosen_src": "puzzle/script_E/t01_01_02.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_01_02.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_01_02.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_01_02.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_01_02.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_01_03.bf",
+    "chosen_src": "puzzle/script_E/t01_01_03.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_01_03.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_01_03.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_01_03.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_01_03.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_01_04.bf",
+    "chosen_src": "puzzle/script_E/t01_01_04.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_01_04.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_01_04.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_01_04.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_01_04.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_01_05.bf",
+    "chosen_src": "puzzle/script_E/t01_01_05.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_01_05.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_01_05.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_01_05.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_01_05.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_01_06.bf",
+    "chosen_src": "puzzle/script_E/t01_01_06.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_01_06.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_01_06.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_01_06.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_01_06.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_01_07.bf",
+    "chosen_src": "puzzle/script_E/t01_01_07.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_01_07.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_01_07.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_01_07.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_01_07.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_01_08.bf",
+    "chosen_src": "puzzle/script_E/t01_01_08.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_01_08.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_01_08.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_01_08.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_01_08.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_01_09.bf",
+    "chosen_src": "puzzle/script_E/t01_01_09.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_01_09.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_01_09.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_01_09.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_01_09.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_01_10.bf",
+    "chosen_src": "puzzle/script_E/t01_01_10.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_01_10.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_01_10.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_01_10.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_01_10.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_02_00.bf",
+    "chosen_src": "puzzle/script_E/t01_02_00.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_02_00.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_02_00.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_02_00.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_02_00.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_02_01.bf",
+    "chosen_src": "puzzle/script_E/t01_02_01.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_02_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_02_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_02_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_02_01.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_02_02.bf",
+    "chosen_src": "puzzle/script_E/t01_02_02.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_02_02.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_02_02.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_02_02.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_02_02.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_02_03.bf",
+    "chosen_src": "puzzle/script_E/t01_02_03.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_02_03.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_02_03.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_02_03.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_02_03.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_02_04.bf",
+    "chosen_src": "puzzle/script_E/t01_02_04.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_02_04.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_02_04.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_02_04.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_02_04.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_02_05.bf",
+    "chosen_src": "puzzle/script_E/t01_02_05.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_02_05.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_02_05.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_02_05.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_02_05.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_02_06.bf",
+    "chosen_src": "puzzle/script_E/t01_02_06.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_02_06.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_02_06.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_02_06.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_02_06.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_02_07.bf",
+    "chosen_src": "puzzle/script_E/t01_02_07.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_02_07.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_02_07.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_02_07.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_02_07.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_02_08.bf",
+    "chosen_src": "puzzle/script_E/t01_02_08.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_02_08.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_02_08.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_02_08.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_02_08.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_02_09.bf",
+    "chosen_src": "puzzle/script_E/t01_02_09.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_02_09.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_02_09.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_02_09.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_02_09.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_02_10.bf",
+    "chosen_src": "puzzle/script_E/t01_02_10.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_02_10.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_02_10.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_02_10.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_02_10.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_03_00.bf",
+    "chosen_src": "puzzle/script_E/t01_03_00.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_03_00.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_03_00.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_03_00.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_03_00.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_03_01.bf",
+    "chosen_src": "puzzle/script_E/t01_03_01.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_03_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_03_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_03_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_03_01.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_03_02.bf",
+    "chosen_src": "puzzle/script_E/t01_03_02.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_03_02.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_03_02.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_03_02.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_03_02.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_03_03.bf",
+    "chosen_src": "puzzle/script_E/t01_03_03.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_03_03.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_03_03.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_03_03.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_03_03.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_03_04.bf",
+    "chosen_src": "puzzle/script_E/t01_03_04.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_03_04.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_03_04.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_03_04.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_03_04.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_03_05.bf",
+    "chosen_src": "puzzle/script_E/t01_03_05.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_03_05.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_03_05.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_03_05.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_03_05.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_03_06.bf",
+    "chosen_src": "puzzle/script_E/t01_03_06.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_03_06.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_03_06.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_03_06.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_03_06.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_03_07.bf",
+    "chosen_src": "puzzle/script_E/t01_03_07.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_03_07.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_03_07.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_03_07.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_03_07.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_03_08.bf",
+    "chosen_src": "puzzle/script_E/t01_03_08.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_03_08.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_03_08.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_03_08.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_03_08.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_03_09.bf",
+    "chosen_src": "puzzle/script_E/t01_03_09.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_03_09.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_03_09.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_03_09.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_03_09.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_03_10.bf",
+    "chosen_src": "puzzle/script_E/t01_03_10.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_03_10.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_03_10.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_03_10.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_03_10.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_04_00.bf",
+    "chosen_src": "puzzle/script_E/t01_04_00.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_04_00.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_04_00.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_04_00.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_04_00.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_04_01.bf",
+    "chosen_src": "puzzle/script_E/t01_04_01.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_04_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_04_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_04_01.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_04_01.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_04_02.bf",
+    "chosen_src": "puzzle/script_E/t01_04_02.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_04_02.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_04_02.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_04_02.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_04_02.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_04_03.bf",
+    "chosen_src": "puzzle/script_E/t01_04_03.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_04_03.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_04_03.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_04_03.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_04_03.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_04_04.bf",
+    "chosen_src": "puzzle/script_E/t01_04_04.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_04_04.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_04_04.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_04_04.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_04_04.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_04_05.bf",
+    "chosen_src": "puzzle/script_E/t01_04_05.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_04_05.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_04_05.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_04_05.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_04_05.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_04_06.bf",
+    "chosen_src": "puzzle/script_E/t01_04_06.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_04_06.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_04_06.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_04_06.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_04_06.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_04_07.bf",
+    "chosen_src": "puzzle/script_E/t01_04_07.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_04_07.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_04_07.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_04_07.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_04_07.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_04_08.bf",
+    "chosen_src": "puzzle/script_E/t01_04_08.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_04_08.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_04_08.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_04_08.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_04_08.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_04_09.bf",
+    "chosen_src": "puzzle/script_E/t01_04_09.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_04_09.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_04_09.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_04_09.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_04_09.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/script/t01_04_10.bf",
+    "chosen_src": "puzzle/script_E/t01_04_10.bf",
+    "chosen_rule": "puzzle_script_lang",
+    "discarded": [
+      {
+        "src": "puzzle/script_F/t01_04_10.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_G/t01_04_10.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_I/t01_04_10.bf",
+        "rule": "puzzle_script_lang"
+      },
+      {
+        "src": "puzzle/script_S/t01_04_10.bf",
+        "rule": "puzzle_script_lang"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/stagename_S/sname10_1sp2.spd",
+    "chosen_src": "puzzle/stagename_S/sname10_1sp2.spd",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "puzzle/stagename_E/sname10_1sp2.spd",
+        "rule": "approved_stagename_S"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/stagename_S/sname10_2sp2.spd",
+    "chosen_src": "puzzle/stagename_S/sname10_2sp2.spd",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "puzzle/stagename_E/sname10_2sp2.spd",
+        "rule": "approved_stagename_S"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/stagename_S/sname10_3sp2.spd",
+    "chosen_src": "puzzle/stagename_S/sname10_3sp2.spd",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "puzzle/stagename_E/sname10_3sp2.spd",
+        "rule": "approved_stagename_S"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/stagename_S/sname10_4sp2.spd",
+    "chosen_src": "puzzle/stagename_S/sname10_4sp2.spd",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "puzzle/stagename_E/sname10_4sp2.spd",
+        "rule": "approved_stagename_S"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/stagename_S/sname1_1sp2.spd",
+    "chosen_src": "puzzle/stagename_S/sname1_1sp2.spd",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "puzzle/stagename_E/sname1_1sp2.spd",
+        "rule": "approved_stagename_S"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/stagename_S/sname2_1sp2.spd",
+    "chosen_src": "puzzle/stagename_S/sname2_1sp2.spd",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "puzzle/stagename_E/sname2_1sp2.spd",
+        "rule": "approved_stagename_S"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/stagename_S/sname2_2sp2.spd",
+    "chosen_src": "puzzle/stagename_S/sname2_2sp2.spd",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "puzzle/stagename_E/sname2_2sp2.spd",
+        "rule": "approved_stagename_S"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/stagename_S/sname2_3sp2.spd",
+    "chosen_src": "puzzle/stagename_S/sname2_3sp2.spd",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "puzzle/stagename_E/sname2_3sp2.spd",
+        "rule": "approved_stagename_S"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/stagename_S/sname3_1sp2.spd",
+    "chosen_src": "puzzle/stagename_S/sname3_1sp2.spd",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "puzzle/stagename_E/sname3_1sp2.spd",
+        "rule": "approved_stagename_S"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/stagename_S/sname3_2sp2.spd",
+    "chosen_src": "puzzle/stagename_S/sname3_2sp2.spd",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "puzzle/stagename_E/sname3_2sp2.spd",
+        "rule": "approved_stagename_S"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/stagename_S/sname3_3sp2.spd",
+    "chosen_src": "puzzle/stagename_S/sname3_3sp2.spd",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "puzzle/stagename_E/sname3_3sp2.spd",
+        "rule": "approved_stagename_S"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/stagename_S/sname4_1sp2.spd",
+    "chosen_src": "puzzle/stagename_S/sname4_1sp2.spd",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "puzzle/stagename_E/sname4_1sp2.spd",
+        "rule": "approved_stagename_S"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/stagename_S/sname4_2sp2.spd",
+    "chosen_src": "puzzle/stagename_S/sname4_2sp2.spd",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "puzzle/stagename_E/sname4_2sp2.spd",
+        "rule": "approved_stagename_S"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/stagename_S/sname5_1sp2.spd",
+    "chosen_src": "puzzle/stagename_S/sname5_1sp2.spd",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "puzzle/stagename_E/sname5_1sp2.spd",
+        "rule": "approved_stagename_S"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/stagename_S/sname5_2sp2.spd",
+    "chosen_src": "puzzle/stagename_S/sname5_2sp2.spd",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "puzzle/stagename_E/sname5_2sp2.spd",
+        "rule": "approved_stagename_S"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/stagename_S/sname5_3sp2.spd",
+    "chosen_src": "puzzle/stagename_S/sname5_3sp2.spd",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "puzzle/stagename_E/sname5_3sp2.spd",
+        "rule": "approved_stagename_S"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/stagename_S/sname6_1sp2.spd",
+    "chosen_src": "puzzle/stagename_S/sname6_1sp2.spd",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "puzzle/stagename_E/sname6_1sp2.spd",
+        "rule": "approved_stagename_S"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/stagename_S/sname6_2sp2.spd",
+    "chosen_src": "puzzle/stagename_S/sname6_2sp2.spd",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "puzzle/stagename_E/sname6_2sp2.spd",
+        "rule": "approved_stagename_S"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/stagename_S/sname6_3sp2.spd",
+    "chosen_src": "puzzle/stagename_S/sname6_3sp2.spd",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "puzzle/stagename_E/sname6_3sp2.spd",
+        "rule": "approved_stagename_S"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/stagename_S/sname6_4sp2.spd",
+    "chosen_src": "puzzle/stagename_S/sname6_4sp2.spd",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "puzzle/stagename_E/sname6_4sp2.spd",
+        "rule": "approved_stagename_S"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/stagename_S/sname7_1sp2.spd",
+    "chosen_src": "puzzle/stagename_S/sname7_1sp2.spd",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "puzzle/stagename_E/sname7_1sp2.spd",
+        "rule": "approved_stagename_S"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/stagename_S/sname7_2sp2.spd",
+    "chosen_src": "puzzle/stagename_S/sname7_2sp2.spd",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "puzzle/stagename_E/sname7_2sp2.spd",
+        "rule": "approved_stagename_S"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/stagename_S/sname7_3sp2.spd",
+    "chosen_src": "puzzle/stagename_S/sname7_3sp2.spd",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "puzzle/stagename_E/sname7_3sp2.spd",
+        "rule": "approved_stagename_S"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/stagename_S/sname7_4sp2.spd",
+    "chosen_src": "puzzle/stagename_S/sname7_4sp2.spd",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "puzzle/stagename_E/sname7_4sp2.spd",
+        "rule": "approved_stagename_S"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/stagename_S/sname7_5sp2.spd",
+    "chosen_src": "puzzle/stagename_S/sname7_5sp2.spd",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "puzzle/stagename_E/sname7_5sp2.spd",
+        "rule": "approved_stagename_S"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/stagename_S/sname8_1sp2.spd",
+    "chosen_src": "puzzle/stagename_S/sname8_1sp2.spd",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "puzzle/stagename_E/sname8_1sp2.spd",
+        "rule": "approved_stagename_S"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/stagename_S/sname9_1sp2.spd",
+    "chosen_src": "puzzle/stagename_S/sname9_1sp2.spd",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "puzzle/stagename_E/sname9_1sp2.spd",
+        "rule": "approved_stagename_S"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/stagename_S/sname9_2sp2.spd",
+    "chosen_src": "puzzle/stagename_S/sname9_2sp2.spd",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "puzzle/stagename_E/sname9_2sp2.spd",
+        "rule": "approved_stagename_S"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/stagename_S/sname9_3sp2.spd",
+    "chosen_src": "puzzle/stagename_S/sname9_3sp2.spd",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "puzzle/stagename_E/sname9_3sp2.spd",
+        "rule": "approved_stagename_S"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/stagename_S/sname9_4sp2.spd",
+    "chosen_src": "puzzle/stagename_S/sname9_4sp2.spd",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "puzzle/stagename_E/sname9_4sp2.spd",
+        "rule": "approved_stagename_S"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/stagename_S/sname9_5sp2.spd",
+    "chosen_src": "puzzle/stagename_S/sname9_5sp2.spd",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "puzzle/stagename_E/sname9_5sp2.spd",
+        "rule": "approved_stagename_S"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/stagename_S/sname9_6sp2.spd",
+    "chosen_src": "puzzle/stagename_S/sname9_6sp2.spd",
+    "chosen_rule": "exact",
+    "discarded": [
+      {
+        "src": "puzzle/stagename_E/sname9_6sp2.spd",
+        "rule": "approved_stagename_S"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/panel/babel_pzl_2d01sp2.spd",
+    "chosen_src": "puzzle/panel/E/babel_pzl_2d01sp2.spd",
+    "chosen_rule": "approved_panel_puzzle_only",
+    "discarded": [
+      {
+        "src": "puzzle/panel/F/babel_pzl_2d01sp2.spd",
+        "rule": "approved_panel_puzzle_only"
+      },
+      {
+        "src": "puzzle/panel/G/babel_pzl_2d01sp2.spd",
+        "rule": "approved_panel_puzzle_only"
+      },
+      {
+        "src": "puzzle/panel/I/babel_pzl_2d01sp2.spd",
+        "rule": "approved_panel_puzzle_only"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/panel/cath_yoido_dai01sp2.spd",
+    "chosen_src": "puzzle/panel/E/cath_yoido_dai01sp2.spd",
+    "chosen_rule": "approved_panel_puzzle_only",
+    "discarded": [
+      {
+        "src": "puzzle/panel/F/cath_yoido_dai01sp2.spd",
+        "rule": "approved_panel_puzzle_only"
+      },
+      {
+        "src": "puzzle/panel/G/cath_yoido_dai01sp2.spd",
+        "rule": "approved_panel_puzzle_only"
+      },
+      {
+        "src": "puzzle/panel/I/cath_yoido_dai01sp2.spd",
+        "rule": "approved_panel_puzzle_only"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/panel/gameover_BABEL01sp2.spd",
+    "chosen_src": "puzzle/panel/E/gameover_BABEL01sp2.spd",
+    "chosen_rule": "approved_panel_puzzle_only",
+    "discarded": [
+      {
+        "src": "puzzle/panel/F/gameover_BABEL01sp2.spd",
+        "rule": "approved_panel_puzzle_only"
+      },
+      {
+        "src": "puzzle/panel/G/gameover_BABEL01sp2.spd",
+        "rule": "approved_panel_puzzle_only"
+      },
+      {
+        "src": "puzzle/panel/I/gameover_BABEL01sp2.spd",
+        "rule": "approved_panel_puzzle_only"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/panel/gameover_Command01sp2.spd",
+    "chosen_src": "puzzle/panel/E/gameover_Command01sp2.spd",
+    "chosen_rule": "approved_panel_puzzle_only",
+    "discarded": [
+      {
+        "src": "puzzle/panel/F/gameover_Command01sp2.spd",
+        "rule": "approved_panel_puzzle_only"
+      },
+      {
+        "src": "puzzle/panel/G/gameover_Command01sp2.spd",
+        "rule": "approved_panel_puzzle_only"
+      },
+      {
+        "src": "puzzle/panel/I/gameover_Command01sp2.spd",
+        "rule": "approved_panel_puzzle_only"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/panel/gameover_STORY01sp2.spd",
+    "chosen_src": "puzzle/panel/E/gameover_STORY01sp2.spd",
+    "chosen_rule": "approved_panel_puzzle_only",
+    "discarded": [
+      {
+        "src": "puzzle/panel/F/gameover_STORY01sp2.spd",
+        "rule": "approved_panel_puzzle_only"
+      },
+      {
+        "src": "puzzle/panel/G/gameover_STORY01sp2.spd",
+        "rule": "approved_panel_puzzle_only"
+      },
+      {
+        "src": "puzzle/panel/I/gameover_STORY01sp2.spd",
+        "rule": "approved_panel_puzzle_only"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/panel/good_01sp2.spd",
+    "chosen_src": "puzzle/panel/E/good_01sp2.spd",
+    "chosen_rule": "approved_panel_puzzle_only",
+    "discarded": [
+      {
+        "src": "puzzle/panel/F/good_01sp2.spd",
+        "rule": "approved_panel_puzzle_only"
+      },
+      {
+        "src": "puzzle/panel/G/good_01sp2.spd",
+        "rule": "approved_panel_puzzle_only"
+      },
+      {
+        "src": "puzzle/panel/I/good_01sp2.spd",
+        "rule": "approved_panel_puzzle_only"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/panel/pzl_2d01sp2.spd",
+    "chosen_src": "puzzle/panel/E/pzl_2d01sp2.spd",
+    "chosen_rule": "approved_panel_puzzle_only",
+    "discarded": [
+      {
+        "src": "puzzle/panel/F/pzl_2d01sp2.spd",
+        "rule": "approved_panel_puzzle_only"
+      },
+      {
+        "src": "puzzle/panel/G/pzl_2d01sp2.spd",
+        "rule": "approved_panel_puzzle_only"
+      },
+      {
+        "src": "puzzle/panel/I/pzl_2d01sp2.spd",
+        "rule": "approved_panel_puzzle_only"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/panel/pzl_2d02sp2.spd",
+    "chosen_src": "puzzle/panel/E/pzl_2d02sp2.spd",
+    "chosen_rule": "approved_panel_puzzle_only",
+    "discarded": [
+      {
+        "src": "puzzle/panel/F/pzl_2d02sp2.spd",
+        "rule": "approved_panel_puzzle_only"
+      },
+      {
+        "src": "puzzle/panel/G/pzl_2d02sp2.spd",
+        "rule": "approved_panel_puzzle_only"
+      },
+      {
+        "src": "puzzle/panel/I/pzl_2d02sp2.spd",
+        "rule": "approved_panel_puzzle_only"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/panel/RAPUNZEL_01sp2.spd",
+    "chosen_src": "puzzle/panel/E/RAPUNZEL_01sp2.spd",
+    "chosen_rule": "approved_panel_puzzle_only",
+    "discarded": [
+      {
+        "src": "puzzle/panel/F/RAPUNZEL_01sp2.spd",
+        "rule": "approved_panel_puzzle_only"
+      },
+      {
+        "src": "puzzle/panel/G/RAPUNZEL_01sp2.spd",
+        "rule": "approved_panel_puzzle_only"
+      },
+      {
+        "src": "puzzle/panel/I/RAPUNZEL_01sp2.spd",
+        "rule": "approved_panel_puzzle_only"
+      }
+    ]
+  },
+  {
+    "cpk": "puzzle",
+    "target": "puzzle/panel/RAPUNZEL_bg_ps3sp2.spd",
+    "chosen_src": "puzzle/panel/E/RAPUNZEL_bg_ps3sp2.spd",
+    "chosen_rule": "approved_panel_puzzle_only",
+    "discarded": [
+      {
+        "src": "puzzle/panel/F/RAPUNZEL_bg_ps3sp2.spd",
+        "rule": "approved_panel_puzzle_only"
+      },
+      {
+        "src": "puzzle/panel/G/RAPUNZEL_bg_ps3sp2.spd",
+        "rule": "approved_panel_puzzle_only"
+      },
+      {
+        "src": "puzzle/panel/I/RAPUNZEL_bg_ps3sp2.spd",
+        "rule": "approved_panel_puzzle_only"
+      }
+    ]
+  }
+]

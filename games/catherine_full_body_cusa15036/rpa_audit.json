@@ -1,0 +1,27 @@
+{
+  "status": "ok",
+  "pkg_path": "G:\\Catherine_Patch_work\\pkg_out\\EP0177-CUSA15036_00-CATHERINEFBEU009-A0100-V0100.pkg",
+  "pkg_size": 12957384704,
+  "cpk_sizes": {
+    "Base.cpk": 1499650512,
+    "Keyfree.cpk": 56360104,
+    "Puzzle.cpk": 788332896,
+    "Patch.cpk": 22854176
+  },
+  "source_cpks": {
+    "Base.cpk": "G:\\Catherine_Patch_work\\cpk_new\\Base.cpk",
+    "Keyfree.cpk": "G:\\Catherine_Patch_work\\cpk_new\\Keyfree.cpk",
+    "Puzzle.cpk": "G:\\Catherine_Patch_work\\cpk_new\\Puzzle.cpk"
+  },
+  "patch_expected_size": 22854176,
+  "patch_validated": true,
+  "gp4_path": "G:\\Catherine_Patch_work\\CUSA15036-final-v2.gp4",
+  "staging_dir": "G:\\Catherine_Patch_work\\pkg_stage",
+  "temp_dir": "G:\\Catherine_Patch_work\\temp_orbis",
+  "orbis_exit_code": 0,
+  "notes": [
+    "Patch.cpk mantido do ps4_clean_base (22.854.176 bytes) sem alteracao.",
+    "Nenhum artefato de build gravado em C: pelo script; TEMP/TMP apontaram para G:\\Catherine_Patch_work\\temp_orbis.",
+    "CPKs v2 copiados de G:\\Catherine_Patch_work\\cpk_new para staging."
+  ]
+}

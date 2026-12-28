@@ -1,0 +1,60 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0/win-x64",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {},
+    ".NETCoreApp,Version=v8.0/win-x64": {
+      "CriFsCli/1.0.0": {
+        "dependencies": {
+          "CriFsV2Lib": "2.1.2"
+        },
+        "runtime": {
+          "CriFsCli.dll": {}
+        }
+      },
+      "CriFsV2Lib/2.1.2": {
+        "dependencies": {
+          "CriFsV2Lib.Definitions": "1.1.0"
+        },
+        "runtime": {
+          "lib/net7.0/CriFsV2Lib.dll": {
+            "assemblyVersion": "2.1.2.0",
+            "fileVersion": "2.1.2.0"
+          }
+        }
+      },
+      "CriFsV2Lib.Definitions/1.1.0": {
+        "runtime": {
+          "lib/net7.0/CriFsV2Lib.Definitions.dll": {
+            "assemblyVersion": "1.1.0.0",
+            "fileVersion": "1.1.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CriFsCli/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CriFsV2Lib/2.1.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-3GNw+MOiNkq2t6CLlsUwIjIqiOaxpzf8WygpP1W3OlSQl09DW2aJ9RB1mN0WIcC16spECOUJzzSHtNrThRHQNQ==",
+      "path": "crifsv2lib/2.1.2",
+      "hashPath": "crifsv2lib.2.1.2.nupkg.sha512"
+    },
+    "CriFsV2Lib.Definitions/1.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-hPvJ4DR16lVSYHSddUsMTUQLajCALhNA+GDfAY0VMa4xSvBOEbZeCuj2tYO8GqeQMyiosL0/aRaFZ2OgFefRKA==",
+      "path": "crifsv2lib.definitions/1.1.0",
+      "hashPath": "crifsv2lib.definitions.1.1.0.nupkg.sha512"
+    }
+  }
+}

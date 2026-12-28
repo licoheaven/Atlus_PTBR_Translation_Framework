@@ -1,0 +1,34 @@
+SKIPPED REPORT (not applied)
+total_skipped_rows=31
+
+skip_test_kato_target:test/kato/babel_pzl_2d01sp2.spd	puzzle/panel/S/babel_pzl_2d01sp2.spd
+skip_test_kato_target:test/kato/cath_yoido_dai01sp2.spd	puzzle/panel/S/cath_yoido_dai01sp2.spd
+skip_test_kato_target:test/kato/gameover_BABEL01sp2.spd	puzzle/panel/S/gameover_BABEL01sp2.spd
+skip_test_kato_target:test/kato/gameover_Command01sp2.spd	puzzle/panel/S/gameover_Command01sp2.spd
+skip_test_kato_target:test/kato/gameover_STORY01sp2.spd	puzzle/panel/S/gameover_STORY01sp2.spd
+skip_test_kato_target:test/kato/good_01sp2.spd	puzzle/panel/S/good_01sp2.spd
+skip_test_kato_target:test/kato/pzl_2d01sp2.spd	puzzle/panel/S/pzl_2d01sp2.spd
+skip_test_kato_target:test/kato/pzl_2d02sp2.spd	puzzle/panel/S/pzl_2d02sp2.spd
+skip_test_kato_target:test/kato/RAPUNZEL_01sp2.spd	puzzle/panel/S/RAPUNZEL_01sp2.spd
+skip_test_kato_target:test/kato/RAPUNZEL_bg_ps3sp2.spd	puzzle/panel/S/RAPUNZEL_bg_ps3sp2.spd
+disallowed_ext:.png	device/ICON0.png
+disallowed_ext:.png	device/new.png
+disallowed_ext:.bmp	font/rapunzel_font02_width.bmp
+disallowed_ext:.jpg	invitation/session_image.jpg
+disallowed_ext:.gap	patch/character/puzzle/c02_30_0001.GAP
+disallowed_ext:.gap	patch/character/puzzle/c03_30_0001.GAP
+disallowed_ext:.gap	patch/character/puzzle/c04_30_0001.GAP
+disallowed_ext:.gap	patch/character/puzzle/c05_30_0001.GAP
+disallowed_ext:.gap	patch/character/puzzle/c06_30_0001.GAP
+disallowed_ext:.gap	patch/character/puzzle/c07_30_0001.GAP
+disallowed_ext:.gap	patch/character/puzzle/c08_30_0001.GAP
+disallowed_ext:.gap	patch/character/puzzle/c09_30_0001.GAP
+disallowed_ext:.gap	patch/character/puzzle/c14_30_0001.GAP
+disallowed_ext:.gap	patch/character/puzzle/c15_30_0001.GAP
+disallowed_ext:.gap	patch/character/puzzle/c19_30_0001.GAP
+disallowed_ext:.gap	patch/character/puzzle/c20_30_0001.GAP
+disallowed_ext:.png	system/image/overlay.png
+orphan_no_target	title/copyright.dds
+orphan_no_target	title/F_pressanybutton.dds
+orphan_no_target	title/G_pressanybutton.dds
+orphan_no_target	title/I_pressanybutton.dds

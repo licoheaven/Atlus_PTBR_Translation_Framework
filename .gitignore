@@ -1,0 +1,17 @@
+# Build artifacts / large binaries
+*.pkg
+*.cpk
+*.iso
+
+# Local build/staging/temp folders
+ps4_clean_base/
+pkg_stage/
+pkg_out/
+temp_orbis/
+__pycache__/
+*.pyc
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
