@@ -19,7 +19,8 @@ Atlus_PTBR_Framework/
 │       ├── cpk_apply_overlay.py    # Aplica overlay traduzido sobre extrações originais
 │       └── p5r_patch_validator.py  # Validador de patch (P5R/Atlus)
 ├── games/
-│   └── catherine_full_body_cusa15036/
+│   ├── catherine_full_body_cusa15036/
+│   └── persona_4_golden_cusa33874/
 │       ├── patch_files/            # Arquivos de tradução PT-BR mapeados (fonte do patch)
 │       ├── reference_reports/      # Relatórios de mapeamento/conflitos/skips
 │       ├── rpa_audit.json          # Auditoria do build final (tamanhos/hash-contexto)
@@ -40,6 +41,14 @@ Atlus_PTBR_Framework/
 - `Patch.cpk` (textos) mantido/travado em **22.854.176 bytes** (1080 arquivos) no build validado.
 - Build final validado: `Catherine_Full_Body_PTBR_FINAL_v2.pkg` (APP completo, passcode `00000000000000000000000000000000`).
 
+## Persona 4 Golden (PS5 CUSA33874)
+
+- Port PT-BR validado no console (PS5, FW 14.23).
+- Content ID: `EP0177-CUSA33874_00-PERSON4GOLDEP000`; passcode `00000000000000000000000000000000`.
+- Tradução base: Phantasie Translate.
+- Injeção: `data_e_cri.cpk` (1.914 + 4 preservados), `data_cri.cpk` (78 + correção `E550_060.PM1` + CSV 4 colunas SJIS para 97 dummies), `data_movie.cpk` (3 `.usm`).
+- Build APP completo com limpeza de `sce_sys` e compilação via `orbis-pub-cmd`.
+
 ## Uso (visão geral)
 
 1. Extrair CPKs originais do jogo base (CriFsCli).
@@ -56,3 +65,16 @@ Atlus_PTBR_Framework/
 - Python 3.x.
 - .NET Runtime compatível para `CriFsCli` (build atual: net8.0).
 - Espaço em disco: builds de PKG PS4 podem exigir > 100 GB temporários.
+
+## Arquivos e tamanhos — `games/persona_4_golden_cusa33874/`
+
+| Arquivo | Tamanho |
+|---|---:|
+| `P4G_CUSA33874_PTBR.gp4` | 7.76 KB |
+| `README.md` | 2.00 KB |
+| `reference_reports/map_report.txt` | 0.54 KB |
+| `reference_reports/map_report_summary.json` | 4.34 KB |
+| `scripts/build_p4g_pkg.py` | 9.60 KB |
+| `scripts/make_p4g_data_cri_csv.py` | 2.66 KB |
+| `scripts/map_p4g_patch.py` | 6.28 KB |
+| **Total (7 arquivos)** | **33.17 KB** |
